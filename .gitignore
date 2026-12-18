@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build output
+web/dist/
+
+# Environment secrets (use .env.example as a template)
+.env
+.env.*
+!.env.example
+
+# Runtime uploads (cover images are created by seed and users)
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# Tool / OS files
+.freebuff/
+.DS_Store
+Thumbs.db
